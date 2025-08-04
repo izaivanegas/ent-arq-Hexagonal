@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: entendiendo-hexagonal
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/usuariosdb
+    username: izai
+    password: vanegas
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

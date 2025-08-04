@@ -1,0 +1,13 @@
+services:
+  mysqldbtest:
+    image: mysql:8.0
+    container_name: mysqldbtest
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: adminpassword
+      MYSQL_DATABASE: usuariosdb
+      MYSQL_USER: izai
+      MYSQL_PASSWORD: vanegas
+    ports:
+      - "3306:3306"
+
